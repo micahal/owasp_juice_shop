@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Logged In</title>
+</head>
+<body style="text-align: center; background-color: lightgray; padding-top: 50px;">
+    <h1>You are logged in!</h1>
+    <h1 id="greeting"></h1>
+</body>
+<script>
+    const email = localStorage.getItem("email");
+    if (email) {
+        document.getElementById("greeting").innerHTML = "hi " + email;
+    }
+</script>
+</html>

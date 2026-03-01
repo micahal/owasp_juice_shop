@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<main>
+    <head>
+        <title>Owasp Juice Shop Login</title>
+    </head>
+    <body style="background-color: gray;">
+        <h2 style="text-align: center;">Enter your email & password below to login</h2>
+        <form style="text-align: center;" onsubmit="return verify(event);">
+            <div>
+                <input type="text" id="email" placeholder="Email" style="padding: 5px; margin: 5px;">
+            </div>
+            <div>
+                <input type="password" id="password" placeholder="Password" style="padding: 5px; margin: 5px;">
+            </div>
+            <div>
+                <button type="submit" style="padding: 10px 20px; margin-top: 10px; background-color: #4CAF50; color: white; border: none; border-radius: 5px; cursor: pointer;">Submit</button>
+            </div>
+        </form>
+        <script src="main.js"></script>
+    </body>
+</main>
